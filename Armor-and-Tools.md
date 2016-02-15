@@ -1,7 +1,5 @@
 ## Armor:
 
-***
-
 * Spartan Helmet
 * Spartan Chestplate
 * Spartan Leggings

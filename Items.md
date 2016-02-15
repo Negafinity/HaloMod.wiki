@@ -26,8 +26,6 @@
 
 ## Weapons:
 
-***
-
 * Energy Sword
 * Promethean Sword
 * Rocket Launcher

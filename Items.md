@@ -1,7 +1,5 @@
 ## Items:
 
-***
-
 * Spartanium Ingot
 * Red Plasma Ingot
 * Green Plasma Ingot

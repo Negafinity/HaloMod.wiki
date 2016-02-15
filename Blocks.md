@@ -1,7 +1,5 @@
 ## Blocks:
 
-***
-
 * Spartanium Block
 * Red Plasma Block
 * Purple Plasma Block
@@ -12,8 +10,6 @@
 * Titanium Block
 
 ## Ores:
-
-***
 
 * Spartanium Ore
 * Purple Plasma Ore
